@@ -1,13 +1,13 @@
 
 ### SNAKE - spill
 
-* Kjør snake_main.py , for å strte spillet.
+* Kjørfilen : snake_main.py , for å starte spillet.
 
-* du kan velge vansklighetsgrad : Easy , Medium and Hard.
+* du kan velge vanskelighetsgrad : Easy , Medium og  Hard.
 
-* hver gang du treffer blå brikke - vokser halen på slangen din
+* hver gang du treffer en blå brikke - vokser halen på slangen din
 
-* dersom du trefer dine gen hale --> Game over
+* dersom du treffer dine egen hale --> Game over
 
-* trefer du hjørnene på skjermen uten å ha truffet den blå brikken --> Game over
+* treffer du hjørnene på skjermen uten å ha truffet den blå brikken --> Game over
 
