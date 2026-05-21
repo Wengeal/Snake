@@ -1,0 +1,28 @@
+Ekstrafeltet - egne forbedringer i Snake
+
+Jeg har lagt til disse forbedringene i steg 8:
+
+1) Velkomstskjerm med piltastnavigasjon
+- Spillet starter i en meny.
+- Opp/Ned velger vanskelighetsgrad, og Enter starter spillet.
+
+2) Ulike vanskelighetsgrader og dynamisk brett
+- Easy, Normal og Hard har ulike størrelser og ulik fart.
+- Brettet opprettes dynamisk ut fra valgt vanskelighetsgrad.
+
+3) Pausefunksjon
+- Trykk p for pause og p igjen for å fortsette.
+- Dette er også vist tydelig i instruksjonsteksten på startsiden.
+
+4) Restart etter game over
+- Trykk Enter/Return etter game over for å gå tilbake til menyen og starte på nytt.
+- Dette er også vist i game over-visningen.
+
+5) Jevnere styring ved raske tastetrykk
+- Retninger legges i en kort koe.
+- Ugyldige 180-graders vendinger filtreres bort.
+
+6) Visuelle forbedringer
+- Brettet har egne farger for tomme ruter, slange og epler.
+- Menyen er laget som en tydelig startskjerm.
+- Slangehodet har to øyne for tydeligere og morsommere uttrykk.
